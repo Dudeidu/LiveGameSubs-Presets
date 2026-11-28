@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "preset_id": "trails_sky_1st_en_he",
+  "game_name": "Trails in the Sky 1st Chapter",
+  "title": "Trails in the Sky 1st Chapter (EN -> HE)",
+  "author": "Dudeidu (Ariel S)",
+  "source_lang": "en",
+  "target_lang": "he",
+  "description": "Auto-detect JRPG preset with Bracer Guild & character gender glossary for Hebrew.",
+  "tags": [
+    "jrpg",
+    "auto-detect",
+    "hebrew"
+  ],
+  "upvotes": 1,
+  "rating": 5.0
+}

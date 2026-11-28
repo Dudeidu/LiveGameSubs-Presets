@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "game_id": "fields_of_mistria_en_he",
+  "display_name": "Fields of Mistria (EN -> HE)",
+  "source_lang": "en",
+  "target_lang": "he",
+  "honorifics": "omit",
+  "auto_detect_regions": true,
+  "auto_render_style": "immersive_fast",
+  "window_bounds_mode": "auto",
+  "zones": [
+    {
+      "zone_id": "ignore_version_corner",
+      "label": "Version Number Corner",
+      "rect": {
+        "x": 0.0,
+        "y": 0.92,
+        "w": 0.16,
+        "h": 0.08
+      },
+      "mode": "ignore",
+      "enabled": true
+    }
+  ]
+}

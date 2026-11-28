@@ -1,0 +1,64 @@
+{
+  "schema_version": 2,
+  "presets": [
+    {
+      "preset_id": "fields_of_mistria_en_he",
+      "schema_version": 2,
+      "game_name": "Fields of Mistria",
+      "title": "Fields of Mistria — Immersive Hebrew",
+      "author": "Official Starter",
+      "source_lang": "en",
+      "target_lang": "he",
+      "description": "Auto-detect + Immersive color matching + version-corner ignore zone + full villager gender glossary.",
+      "tags": [
+        "pixel-art",
+        "immersive",
+        "auto-detect",
+        "hebrew"
+      ],
+      "files": {
+        "context.txt": {
+          "size": 844,
+          "sha256": "40d9884f4af5a8cd06e13f6500d573ff5da622623aff04f258f96431a13867ff"
+        },
+        "preset_meta.json": {
+          "size": 473,
+          "sha256": "3423a9a5e79c00f6a8f37b83529ac769a33e1cabaa244387d579b62995814e88"
+        },
+        "zones.json": {
+          "size": 547,
+          "sha256": "d26929e1da6e3472f28bf8162891afdd19d372a9938313cdef5d5ef636eba929"
+        }
+      }
+    },
+    {
+      "preset_id": "trails_sky_1st_en_he",
+      "schema_version": 2,
+      "game_name": "Trails in the Sky 1st Chapter",
+      "title": "Trails in the Sky 1st Chapter (EN -> HE)",
+      "author": "Dudeidu (Ariel S)",
+      "source_lang": "en",
+      "target_lang": "he",
+      "description": "Auto-detect JRPG preset with Bracer Guild & character gender glossary for Hebrew.",
+      "tags": [
+        "jrpg",
+        "auto-detect",
+        "hebrew"
+      ],
+      "files": {
+        "context.txt": {
+          "size": 6686,
+          "sha256": "4bc7faa20cabd2a30739aeaa0b98cbbcfac2786111d4d4be7c6842d781079863"
+        },
+        "preset_meta.json": {
+          "size": 443,
+          "sha256": "736d7e3c31af75e593bf10f69672059d231b209266fce14d5765e6fff9963d12"
+        },
+        "zones.json": {
+          "size": 556,
+          "sha256": "edba74ca5c0517be29185e64b23c0488a3bd0db65671bf6e86fc60d9d8b74a37"
+        }
+      }
+    }
+  ]
+}

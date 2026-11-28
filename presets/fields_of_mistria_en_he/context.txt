@@ -1,0 +1,18 @@
+# Global Game & Lore Notes
+Cozy fantasy farming RPG (Fields of Mistria). Use warm, natural spoken Hebrew.
+
+# Glossary Entries (Source -> Target | Gender | Note)
+- Mistria -> מיסטריה | N/A | Town name
+- Capital -> הבירה | N/A | Royal capital city
+- Adventurer's Guild -> גילדת ההרפתקנים | N/A | Guild organization
+- Adeline -> אדלין | F | Town leader
+- Eiland -> איילנד | M | Historical society head, Adeline's brother
+- Celine -> סלין | F | Florist and gardener
+- Hayden -> היידן | M | Neighboring farmer
+- Juniper -> ג'וניפר | F | Sorceress
+- March -> מארץ' | M | Blacksmith
+- Reina -> ריינה | F | Inn cook
+- Ryis -> רייס | M | Carpenter
+- Valen -> ואלן | F | Town doctor
+- Balor -> באלור | M | Traveling merchant
+- Caldarus -> קלדרוס | M | Ancient dragon statue

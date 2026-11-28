@@ -1,0 +1,112 @@
+# Notes
+Trails in the Sky 1st Chapter (EN -> HE) glossary & lore.
+Keep character names, Bracer Guild terminology, Orbal technology terms, and Liberl locations consistent in natural Hebrew.
+
+# Party Members & Main Cast
+- Estelle Bright -> אסטל ברייט | F | Energetic junior Bracer protagonist
+- Estelle -> אסטל | F | Main protagonist, Cassius's daughter
+- Joshua Bright -> ג'ושוע ברייט | M | Calm adopted brother and Bracer partner
+- Joshua -> ג'ושוע | M | Estelle's Bracer partner
+- Scherazard Harvey -> שראזארד הארווי | F | Veteran Senior Bracer (Silver Streak)
+- Scherazard -> שראזארד | F | Senior Bracer mentor to Estelle and Joshua
+- Schera -> שרה | F | Nickname for Scherazard
+- Olivier Lenheim -> אוליבייה לנהיים | M | Flamboyant traveling bard from Erebonia
+- Olivier -> אוליבייה | M | Traveling bard
+- Kloe Rinz -> קלואי רינץ | F | Polite Jenis Royal Academy student
+- Kloe -> קלואי | F | Jenis Royal Academy student
+- Agate Crosner -> אגאט קרוסנר | M | Blunt greatsword-wielding Bracer
+- Agate -> אגאט | M | Greatsword Bracer
+- Tita Russell -> טיטה ראסל | F | Young orbment engineer, Professor Russell's granddaughter
+- Tita -> טיטה | F | Young orbment engineer
+- Zin Vathek -> זין ואטק | M | Martial artist Bracer from Calvard
+- Zin -> זין | M | Martial artist Bracer
+- Cassius Bright -> קסיוס ברייט | M | Legendary S-rank Bracer, Estelle's father
+- Cassius -> קסיוס | M | Estelle's father
+
+# Notable NPCs & Antagonists
+- Aina Holden -> איינה הולדן | F | Rolent Bracer Guild receptionist
+- Aina -> איינה | F | Rolent Bracer Guild receptionist
+- Mayor Klaus -> ראש העיר קלאוס | M | Mayor of Rolent
+- Mayor Maybelle -> ראשת העיר מייבל | F | Mayor of Bose
+- Maybelle -> מייבל | F | Mayor of Bose
+- Professor Russell -> פרופסור ראסל | M | Genius orbal scientist in Zeiss
+- Albert Russell -> אלברט ראסל | M | Genius orbal scientist
+- Josette Capua -> ג'וזט קאפואה | F | Sky Bandit leader's sister
+- Josette -> ג'וזט | F | Sky Bandit
+- Kyle Capua -> קייל קאפואה | M | Sky Bandit brother
+- Don Capua -> דון קאפואה | M | Sky Bandit leader
+- Nial Burns -> ניאל ברנס | M | Liberl News reporter
+- Nial -> ניאל | M | Reporter for Liberl News
+- Dorothy Hyatt -> דורותי היאט | F | Liberl News photographer
+- Dorothy -> דורותי | F | Photographer for Liberl News
+- Colonel Richard -> קולונל ריצ'רד | M | Royal Army Intelligence Division commander
+- Alan Richard -> אלן ריצ'רד | M | Royal Army officer
+- Professor Alba -> פרופסור אלבה | M | Wandering archaeologist
+- Queen Alicia -> המלכה אלישיה | F | Queen of Liberl
+- Duke Dunan -> הדוכס דונאן | M | Liberl noble
+
+# Bracer Guild & Organizations
+- Bracer Guild -> גילדת התומכים | N/A | Civilian protection guild
+- Senior Bracer -> תומך בכיר | M | Full-rank Bracer
+- Junior Bracer -> תומך זוטר | M | Trainee Bracer
+- Bracer Points -> נקודות תומך | N/A | Guild rank points (BP)
+- Bracers -> תומכים | N/A | Members of the Bracer Guild
+- Bracer -> תומך | M | Member of the Bracer Guild
+- Royal Army -> הצבא המלכותי | N/A | Liberl Kingdom military
+- Royal Guards -> המשמר המלכותי | N/A | Elite royal guard unit
+- Intelligence Division -> אגף המודיעין | N/A | Liberl military intelligence
+- Sky Bandits -> שודדי השמיים | N/A | Capua family airship bandits
+- Sky Pirates -> פיראטי השמיים | N/A | Airship bandits
+- Liberl News -> חדשות ליברל | N/A | National newspaper
+
+# World & Locations
+- Liberl Kingdom -> ממלכת ליברל | N/A | Main country setting
+- Liberl -> ליברל | N/A | Main country setting
+- Erebonia -> ארבוניה | N/A | Neighboring northern empire
+- Calvard -> קאלווארד | N/A | Neighboring eastern republic
+- Rolent -> רולנט | N/A | Starting agricultural city
+- Bose -> בוזה | N/A | Commercial northern city
+- Ruan -> רואן | N/A | Coastal port city
+- Zeiss -> צייס | N/A | Industrial orbal technology city
+- Grancel -> גרנסל | N/A | Royal capital of Liberl
+- Mistwald -> מיסטוולד | N/A | Forest near Rolent
+- Haken Gate -> שער האקן | N/A | Northern border fortress
+- Krone Pass -> מעבר קרונה | N/A | Mountain pass between Bose and Ruan
+- Nebel Valley -> עמק נבל | N/A | Valley near Bose
+- Jenis Royal Academy -> האקדמיה המלכותית ג'ניס | N/A | Prestigious school in Ruan
+- Linde -> לינדה | N/A | Missing passenger airliner
+- Arseille -> ארסייל | N/A | Royal Guard flagship airship
+
+# Orbal Technology, Combat & Currency
+- Combat Orbment -> אורבמנט קרב | N/A | Personal battle orbment device
+- Black Orbment -> האורבמנט השחור | N/A | Mysterious artifact orbment
+- Orbments -> אורבמנטים | N/A | Orbal devices
+- Orbment -> אורבמנט | N/A | Orbal device
+- Orbal Arts -> אומנויות אורבל | N/A | Magic cast via orbments
+- Orbal -> אורבל | N/A | Energy technology powered by orbments
+- Quartz -> קוורץ | N/A | Crystal circuits slotted into orbments
+- Sepith -> ספית' | N/A | Elemental crystal shards
+- Septium -> ספטיום | N/A | Raw energy crystal mineral
+- S-Craft -> S-קראפט | N/A | Character ultimate skill
+- S-Break -> S-ברייק | N/A | Interrupt turn with S-Craft
+- Crafts -> כישורים | N/A | Character-specific combat skills
+- Craft -> כישור | N/A | Character-specific combat skill
+- Arts -> קסמים | N/A | Orbal magic spells
+- Mira -> מירה | N/A | Liberl currency
+
+# Common Shop Items & Categories
+- Tear Balm -> משחת דמעה | N/A | Basic HP healing item
+- Teara Balm -> משחת טארה | N/A | Medium HP healing item
+- Tearal Balm -> משחת טאראל | N/A | High HP healing item
+- Thelas Balm -> משחת תלאס | N/A | Revival healing item
+- EP Charge I -> מטען EP I | N/A | Basic EP recovery item
+- EP Charge II -> מטען EP II | N/A | Medium EP recovery item
+- EP Charge -> מטען EP | N/A | EP recovery item
+- Antidote -> נוגדן | N/A | Cures poison
+- Eye Drops -> טיפות עיניים | N/A | Cures blind
+- Maple Cookie -> עוגיית מייפל | N/A | Snack recovery item
+- Liberl News Issue 1 -> חדשות ליברל גיליון 1 | N/A | Collectible newspaper
+- Recovery -> ריפוי | N/A | Shop item category
+- Support -> תמיכה | N/A | Shop item category
+- Snacks -> חטיפים | N/A | Shop item category
+- Books -> ספרים | N/A | Shop item category

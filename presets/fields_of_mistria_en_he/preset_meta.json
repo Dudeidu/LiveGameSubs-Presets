@@ -1,0 +1,18 @@
+{
+  "preset_id": "fields_of_mistria_en_he",
+  "game_name": "Fields of Mistria",
+  "title": "Fields of Mistria — Immersive Hebrew",
+  "author": "Official Starter",
+  "source_lang": "en",
+  "target_lang": "he",
+  "description": "Auto-detect + Immersive color matching + version-corner ignore zone + full villager gender glossary.",
+  "tags": [
+    "pixel-art",
+    "immersive",
+    "auto-detect",
+    "hebrew"
+  ],
+  "upvotes": 18,
+  "rating": 4.9,
+  "schema_version": 2
+}
