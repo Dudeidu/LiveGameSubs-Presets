@@ -1,0 +1,256 @@
+# Global Game & Lore Notes
+Keep character names, Bracer Guild terminology, Orbal technology terms, and Liberl locations consistent in natural Hebrew.
+
+# Glossary Entries (Source -> Target | Gender | Note)
+- Trails in the Sky 1st Chapter (EN -> HE) glossary & lore.
+- Estelle Bright -> אסטל ברייט | F | Energetic junior Bracer protagonist
+- Estelle -> אסטל | F | Main protagonist, Cassius's daughter
+- Joshua Bright -> ג'ושוע ברייט | M | Calm adopted brother and Bracer partner
+- Joshua -> ג'ושוע | M | Estelle's Bracer partner
+- Scherazard Harvey -> שראזארד הארווי | F | Veteran Senior Bracer (Silver Streak)
+- Scherazard -> שראזארד | F | Senior Bracer mentor to Estelle and Joshua
+- Schera -> שרה | F | Nickname for Scherazard
+- Olivier Lenheim -> אוליבייה לנהיים | M | Flamboyant traveling bard from Erebonia
+- Olivier -> אוליבייה | M | Traveling bard
+- Kloe Rinz -> קלואי רינץ | F | Polite Jenis Royal Academy student
+- Kloe -> קלואי | F | Jenis Royal Academy student
+- Agate Crosner -> אגאט קרוסנר | M | Blunt greatsword-wielding Bracer
+- Agate -> אגאט | M | Greatsword Bracer
+- Tita Russell -> טיטה ראסל | F | Young orbment engineer, Professor Russell's granddaughter
+- Tita -> טיטה | F | Young orbment engineer
+- Zin Vathek -> ג'ין ואת'ק | M | Martial artist Bracer from Calvard
+- Zin -> ג'ין | M | Martial artist Bracer
+- Cassius Bright -> קסיוס ברייט | M | Legendary S-rank Bracer, Estelle's father
+- Cassius -> קסיוס | M | Estelle's father
+- Aina Holden -> איינה הולדן | F | Rolent Bracer Guild receptionist
+- Aina -> איינה | F | Rolent Bracer Guild receptionist
+- Mayor Klaus -> ראש העיר קלאוס | M | Mayor of Rolent
+- Mayor Maybelle -> ראשת העיר מייבל | F | Mayor of Bose
+- Maybelle -> מייבל | F | Mayor of Bose
+- Professor Russell -> פרופסור ראסל | M | Genius orbal scientist in Zeiss
+- Albert Russell -> אלברט ראסל | M | Genius orbal scientist
+- Josette Capua -> ג'וזט קאפואה | F | Sky Bandit leader's sister
+- Josette -> ג'וזט | F | Sky Bandit
+- Kyle Capua -> קייל קאפואה | M | Sky Bandit brother
+- Don Capua -> דון קאפואה | M | Sky Bandit leader
+- Nial Burns -> ניאל ברנס | M | Liberl News reporter
+- Nial -> ניאל | M | Reporter for Liberl News
+- Dorothy Hyatt -> דורותי היאט | F | Liberl News photographer
+- Dorothy -> דורותי | F | Photographer for Liberl News
+- Colonel Richard -> קולונל ריצ'רד | M | Royal Army Intelligence Division commander
+- Alan Richard -> אלן ריצ'רד | M | Royal Army officer
+- Professor Alba -> פרופסור אלבה | M | Wandering archaeologist
+- Queen Alicia -> המלכה אלישיה | F | Queen of Liberl
+- Duke Dunan -> הדוכס דונאן | M | Liberl noble
+- Bracer Guild -> גילדת הברייסרים | N/A | Civilian protection guild
+- Senior Bracer -> ברייסר בכיר | M | Full-rank Bracer
+- Junior Bracer -> ברייסר זוטר | M | Trainee Bracer
+- Bracer Points -> נקודות ברייסר | N/A | Guild rank points (BP)
+- Bracers -> ברייסרים | N/A | Members of the Bracer Guild
+- Bracer -> ברייסר | M | Member of the Bracer Guild
+- Royal Army -> הצבא המלכותי | N/A | Liberl Kingdom military
+- Royal Guards -> המשמר המלכותי | N/A | Elite royal guard unit
+- Intelligence Division -> אגף המודיעין | N/A | Liberl military intelligence
+- Sky Bandits -> שודדי השמיים | N/A | Capua family airship bandits
+- Sky Pirates -> פיראטי השמיים | N/A | Airship bandits
+- Liberl News -> חדשות ליברל | N/A | National newspaper
+- Liberl Kingdom -> ממלכת ליברל | N/A | Main country setting
+- Liberl -> ליברל | N/A | Main country setting
+- Erebonia -> ארבוניה | N/A | Neighboring northern empire
+- Calvard -> קאלווארד | N/A | Neighboring eastern republic
+- Rolent -> רולנט | N/A | Starting agricultural city
+- Bose -> בוז | N/A | Commercial northern city
+- Ruan -> רואן | N/A | Coastal port city
+- Zeiss -> צייס | N/A | Industrial orbal technology city
+- Grancel -> גרנסל | N/A | Royal capital of Liberl
+- Mistwald -> מיסטוולד | N/A | Forest near Rolent
+- Haken Gate -> שער האקן | N/A | Northern border fortress
+- Krone Pass -> מעבר קרונה | N/A | Mountain pass between Bose and Ruan
+- Nebel Valley -> עמק נבל | N/A | Valley near Bose
+- Jenis Royal Academy -> האקדמיה המלכותית ג'ניס | N/A | Prestigious school in Ruan
+- Linde -> לינדה | N/A | Missing passenger airliner
+- Arseille -> ארסייל | N/A | Royal Guard flagship airship
+- Combat Orbment -> אורבמנט קרב | N/A | Personal battle orbment device
+- Black Orbment -> האורבמנט השחור | N/A | Mysterious artifact orbment
+- Orbments -> אורבמנטים | N/A | Orbal devices
+- Orbment -> אורבמנט | N/A | Orbal device
+- Orbal Arts -> אמנויות אורבל | N/A | Magic cast via orbments
+- Orbal -> אורבל | N/A | Energy technology powered by orbments
+- Quartz -> קוורץ | N/A | Crystal circuits slotted into orbments
+- Sepith -> ספית | N/A | Elemental crystal shards
+- Septium -> ספטיום | N/A | Raw energy crystal mineral
+- S-Craft -> S-קראפט | N/A | Character ultimate skill
+- S-Break -> S-ברייק | N/A | Interrupt turn with S-Craft
+- Crafts -> טכניקות | N/A | Character-specific combat skills
+- Craft -> טכניקה | N/A | Character-specific combat skill
+- Arts -> אמנויות | N/A | Orbal magic spells
+- Mira -> מירה | N/A | Liberl currency
+- Tear Balm -> משחת טאר | N/A | Basic HP healing item
+- Teara Balm -> משחת טארה | N/A | Medium HP healing item
+- Tearal Balm -> משחת טאראל | N/A | High HP healing item
+- Thelas Balm -> משחת תלאס | N/A | Revival healing item
+- EP Charge I -> מטען EP I | N/A | Basic EP recovery item
+- EP Charge II -> מטען EP II | N/A | Medium EP recovery item
+- EP Charge -> מטען EP | N/A | EP recovery item
+- Antidote -> נוגדן רעל | N/A | Cures poison
+- Eye Drops -> טיפות עיניים | N/A | Cures blind
+- Maple Cookie -> עוגיית מייפל | N/A | Snack recovery item
+- Liberl News Issue 1 -> חדשות ליברל גיליון 1 | N/A | Collectible newspaper
+- Recovery -> ריפוי | N/A | Shop item category
+- Support -> תמיכה | N/A | Shop item category
+- Snacks -> חטיפים | N/A | Shop item category
+- Books -> ספרים | N/A | Shop item category
+- Klaudia von Auslese -> קלאודיה פון אוסלזה | F | Crown Princess of Liberl (Kloe's true identity)
+- Princess Klaudia -> הנסיכה קלאודיה | F | Crown Princess of Liberl
+- Sieg -> זיג | M | Kloe's white falcon
+- Julia Schwarz -> ג'וליה שוורץ | F | Royal Guard Captain
+- Captain Schwarz -> קפטנית שוורץ | F | Royal Guard Captain
+- Kanone Amalthea -> קאנונה אמלתאה | F | Intelligence Division Captain
+- Captain Amalthea -> קפטנית אמלתאה | F | Intelligence Division Captain
+- Lorence Belgar -> לורנס בלגאר | M | Masked Intelligence Division Lieutenant
+- Lieutenant Lorence -> סגן לורנס | M | Intelligence Division officer
+- Georg Weissmann -> גאורג וייסמן | M | Ouroboros Anguis (Professor Alba's true identity)
+- General Morgan -> גנרל מורגן | M | Commander of the Bose Garrison
+- Mueller Vander -> מולר ואנדר | M | Erebonian military attaché, Olivier's handler
+- Anelace Elfead -> אנליס אלפיד | F | Young sword-wielding Bracer
+- Kurt Nardin -> קורט נארדין | M | Veteran spear-wielding Bracer
+- Carna -> קרנה | F | Gun-wielding Bracer
+- Grant -> גרנט | M | Bracer in Bose/Grancel
+- Kilika Rouran -> קיליקה רוראן | F | Zeiss Bracer Guild receptionist
+- Lugran -> לוגראן | M | Bose Bracer Guild receptionist
+- Jean -> ז'אן | M | Ruan Bracer Guild receptionist
+- Elnan -> אלנן | M | Grancel Bracer Guild receptionist
+- Lila -> ליילה | F | Mayor Maybelle's maid
+- Mayor Dalmore -> ראש העיר דאלמור | M | Mayor of Ruan
+- Gilbert Stein -> גילברט שטיין | M | Mayor Dalmore's secretary
+- Matron Theresa -> המטרונית תרזה | F | Head of Mercia Orphanage
+- Dean Collins -> דיקן קולינס | M | Dean of Jenis Royal Academy
+- Jill Ridonor -> ג'יל רידונור | F | Student Council President at Jenis
+- Hans -> הנס | M | Student Council Vice President at Jenis
+- Lucy Seiland -> לוסי סיילנד | F | Jenis Royal Academy student
+- Murdock -> מרדוק | M | Chief of Zeiss Central Factory
+- Gustav -> גוסטב | M | Chief engineer at Zeiss Central Factory
+- Faye -> פיי | F | Zeiss Central Factory mechanic
+- Phillip -> פיליפ | M | Duke Dunan's butler
+- Hilda -> הילדה | F | Queen Alicia's chief maid
+- Cid -> סיד | M | Royal Army Major
+- Father Divine -> האב דיוויין | M | Priest of Rolent Chapel
+- Zemuria -> זמוריה | N/A | Continent where the story takes place
+- Erebonian Empire -> האימפריה הארבונית | N/A | Full name of Erebonia
+- Republic of Calvard -> הרפובליקה של קאלווארד | N/A | Full name of Calvard
+- Septian Church -> הכנסייה הספטיאנית | N/A | Dominant religion of Zemuria
+- Aidios -> איידיוס | F | Goddess of the Sky
+- Sept-Terrion -> ספט-טריון | N/A | Seven ancient treasures gifted by Aidios
+- Aureole -> אוראול | N/A | The Shining Ring (Sept-Terrion of Space)
+- Hundred Days War -> מלחמת מאה הימים | N/A | Past war between Liberl and Erebonia
+- Orbal Revolution -> המהפכה האורבלית | N/A | Era of rapid orbal technological advancement
+- Zeiss Central Factory -> המפעל המרכזי של צייס | N/A | Premier orbal research and manufacturing hub
+- ZCF -> ZCF | N/A | Abbreviation for Zeiss Central Factory
+- Capel -> קאפל | N/A | Orbal supercomputer at ZCF
+- Ouroboros -> אורובורוס | N/A | Secret society
+- Anguis -> אנגוויס | M | High-ranking Ouroboros leader
+- Enforcer -> אנפורסר | M | Ouroboros field operative
+- Gospel -> גוספל | N/A | Mysterious black orbment device
+- Reverie -> רוורי | N/A | Ancient autonomous guardian mech
+- Ravens -> העורבים | N/A | Ruan street gang
+- Special Ops -> הכוחות המיוחדים | N/A | Elite covert military unit
+- Capua Family -> משפחת קאפואה | N/A | Sky Bandit family
+- Bright Residence -> בית משפחת ברייט | N/A | Estelle and Joshua's home
+- Perzel Farm -> חוות פרזל | N/A | Farm near Rolent
+- Malga Mine -> מכרה מאלגה | N/A | Septium mine near Rolent
+- Esmelas Tower -> מגדל אסמלס | N/A | Ancient tower in Rolent
+- Elize Highway -> כביש אליזה | N/A | Road south of Rolent
+- Milch Main Road -> דרך מילך הראשית | N/A | Road west of Rolent
+- Verte Bridge -> גשר ורטה | N/A | Checkpoint between Rolent and Bose
+- Bose Market -> שוק בוזה | N/A | Large indoor market in Bose
+- Ravennue Village -> כפר ראבנו | N/A | Fruit-growing village near Bose
+- Amberl Tower -> מגדל אמברל | N/A | Ancient tower in Bose
+- Valleria Lake -> אגם ולריה | N/A | Central lake of Liberl
+- Valleria Lakeshore -> חוף אגם ולריה | N/A | Resort area on Valleria Lake
+- Kingfisher Inn -> פונדק השלדג | N/A | Inn at Valleria Lakeshore
+- Air-Letten -> אייר-לטן | N/A | Checkpoint between Bose and Ruan
+- Mercia Orphanage -> בית היתומים מרסיה | N/A | Orphanage near Ruan
+- Manoria Village -> כפר מנוריה | N/A | Flower village near Ruan
+- Sapphirl Tower -> מגדל ספירל | N/A | Ancient tower in Ruan
+- Aura Bridge -> גשר אורה | N/A | Drawbridge in Ruan
+- Lavantar Casino & Bar -> קזינו ובר לבנטאר | N/A | Casino in Ruan
+- Elmo Village -> כפר אלמו | N/A | Hot springs village near Zeiss
+- Carnelia Tower -> מגדל קרנליה | N/A | Ancient tower in Zeiss
+- Wolf Fort -> מבצר הזאב | N/A | Border fortress between Liberl and Calvard
+- Sanktheim Gate -> שער סנקטהיים | N/A | Checkpoint between Zeiss and Grancel
+- Kaldia Tunnel -> מנהרת קלדיה | N/A | Underground tunnel between Ruan and Zeiss
+- Leiston Fortress -> מבצר לייסטון | N/A | Royal Army headquarters
+- Grancel Castle -> טירת גרנסל | N/A | Royal palace in Grancel
+- Grand Arena -> הזירה הגדולה | N/A | Martial arts tournament arena in Grancel
+- Erbe Royal Villa -> הווילה המלכותית ארבה | N/A | Royal villa near Grancel
+- Grancel Cathedral -> קתדרלת גרנסל | N/A | Main church in Grancel
+- Sealed Area -> אזור נעול | N/A | Ancient ruins beneath Grancel Castle
+- Bobcat -> בובקאט | N/A | Sky Bandits' airship
+- Cecilia -> ססיליה | N/A | Passenger airliner
+- Leibnitz -> לייבניץ | N/A | ZCF research airship
+- Earth -> אדמה | N/A | Sepith/Arts element
+- Water -> מים | N/A | Sepith/Arts element
+- Fire -> אש | N/A | Sepith/Arts element
+- Wind -> רוח | N/A | Sepith/Arts element
+- Time -> זמן | N/A | Higher Sepith/Arts element
+- Space -> חלל | N/A | Higher Sepith/Arts element
+- Mirage -> מיראז' | N/A | Higher Sepith/Arts element
+- AT Bonus -> בונוס AT | N/A | Turn-order combat bonus
+- AT Delay -> עיכוב AT | N/A | Pushes target back in turn order
+- Critical -> פגיעה קריטית | N/A | Critical hit / AT bonus
+- Poison -> רעל | N/A | Status ailment
+- Blind -> עיוורון | N/A | Status ailment
+- Mute -> השתקה | N/A | Prevents casting Arts
+- Confuse -> בלבול | N/A | Status ailment
+- Freeze -> קיפאון | N/A | Status ailment
+- Petrify -> התאבנות | N/A | Status ailment
+- Faint -> עילפון | N/A | Status ailment
+- Sleep -> שינה | N/A | Status ailment
+- Burn -> כווייה | N/A | Status ailment
+- Seal -> חסימה | N/A | Prevents physical attacks/Crafts
+- Vanish -> היעלמות | N/A | Temporarily removes unit from battle
+- Shining Pom -> שיינינג פום | N/A | Rare high-XP/Sepith enemy
+- Curia Balm -> משחת קוריה | N/A | Cures all status ailments
+- Reviving Balm -> משחת החייאה | N/A | Revives KO'd ally
+- Celestial Balm -> משחה שמיימית | N/A | Revives ally with full HP
+- Zeram Powder -> אבקת זראם | N/A | Revives and restores HP + 100 CP
+- Zeram Capsule -> קפסולת זראם | N/A | Revives and restores full HP + 200 CP
+- Softening Ointment -> משחה מרככת | N/A | Cures petrify
+- Insulating Tape -> סרט בידוד | N/A | Cures seal
+- Smelling Salts -> מלחי הרחה | N/A | Cures sleep/faint/confuse
+- Purging Balm -> משחת טיהור | N/A | Cures mute
+- S-Tablet -> טבלית S | N/A | Cures stat-down effects
+- Carnelia -> קרנליה | N/A | Collectible novel series
+- Orbal Network -> רשת אורבל | N/A | The infrastructure connecting orbments and communication devices.
+- Stahlritter -> שטאלריטר | M | The 'Steel Knights' within Ouroboros.
+- Orbal Energy -> אנרגיה אורבלית | N/A | The power source derived from Orbal technology.
+- Tactical Orbment -> אורבמנט טקטי | N/A | The device used by combatants to channel arts.
+- Combat Link -> לינק קרבי | N/A | The connection between the user and the orbment.
+- Special Support Section -> מחלקה לתמיכה מיוחדת | N/A | The division Estelle and Joshua join.
+- Bracer Guild Headquarters -> מטה גילדת הברייסרים | N/A | The central organization for Bracers.
+- Master Quartz -> מאסטר קוורץ | N/A | High-grade quartz used for defining orbment slots.
+- Orbal Staff -> מטה אורבלי | N/A | Standard weapon type in the series.
+- Orbal Sword -> חרב אורבלית | N/A | Standard weapon type in the series.
+- Orbal Rapier -> רפייר אורבלית | N/A | Standard weapon type in the series.
+- Orbal Mace -> שרביט אורבלי | N/A | Standard weapon type in the series.
+- Orbal Bow -> קשת אורבלית | N/A | Standard weapon type in the series.
+- Orbal Gun -> אקדח אורבלי | N/A | Standard weapon type in the series.
+- Raven -> רייבן | N/A | Ouroboros rank/title.
+- Orbal Mine -> מכרה אורבל | N/A | Location type/resource source.
+- Orbal Gear -> ציוד אורבלי | N/A | Refers to the mechanical/magical technology used in the world.
+- Orbal Knight -> אביר אורבלי | N/A | A specific class of soldier/warrior using Orbal technology.
+- Orbal Burst -> התפרצות אורבלית | N/A | A specific combat phenomenon or mechanic.
+- Mayor -> ראש העיר | M | Harvested term
+- Elger -> אלגר | M | Speaker
+- Frio -> פריו | M | Speaker
+- Ida -> אידה | F | Speaker
+- Eastern -> מזרחי | N/A
+- Freddy -> פרדי | M
+- Goddess Aidios -> האלה איידיוס | F
+- Orvid -> אורביד | M
+- Bear Claw -> ציפורן דוב | N/A
+- Melders Orbal Workshop -> סדנת אורבאל של מלדר | N/A
+- Rolent Chapel -> כנסיית רולנט | N/A
+- Melders -> מלדרס | N/A
+- Melders Orbal Factory -> מפעל האורבאל של מלדרס | N/A
+- Handbook -> מדריך | N/A

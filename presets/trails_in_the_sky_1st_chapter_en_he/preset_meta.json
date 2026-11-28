@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "preset_id": "trails_in_the_sky_1st_chapter_en_he",
+  "game_name": "Trails in the Sky 1st Chapter",
+  "title": "Trails in the Sky 1st Chapter (EN -> HE)",
+  "author": "Me",
+  "source_lang": "en",
+  "target_lang": "he",
+  "description": "Custom zones, ignore regions, and glossary.",
+  "tags": [
+    "immersive",
+    "auto-detect"
+  ],
+  "upvotes": 1,
+  "rating": 5
+}
