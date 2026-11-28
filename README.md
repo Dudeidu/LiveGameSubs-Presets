@@ -1,13 +1,14 @@
-# LiveGameSubs Community Presets
+# LiveGameSubs Presets
 
-Curated, declarative game presets (capture regions, ignore zones, and lore glossaries) for **LiveGameSubs**.
+Community game presets (capture zones, ignore regions, and glossaries) for [LiveGameSubs](https://github.com/Dudeidu/LiveGameSubs).
 
-## Security & Curation Policy
-- **Zero executable code**: Only `zones.json`, `preset_meta.json`, and optional `context.txt` are allowed per preset folder.
-- **Schema v2 enforced**: Every pull request is validated automatically by GitHub Actions (schema version, file allowlist, size caps, no symlinks, no local machine paths or `log_path` hooks, HTTPS-only `lore_url`, and prompt-injection token filtering).
-- **Tamper-evident catalog**: `index.json` includes SHA-256 checksums for every preset file.
+## Rules for Submitted Presets
+- **Data files only:** Each folder under `presets/<preset_id>/` may contain only `zones.json`, `preset_meta.json`, and an optional `context.txt`. No scripts, binaries, or symlinks.
+- **Schema v2:** Pull requests are checked automatically by GitHub Actions for schema version, file sizes, safe fields (no machine-local paths or `log_path` entries), and HTTPS-only wiki links.
+- **Checksums:** `index.json` stores SHA-256 hashes for every file so the app can verify downloads.
 
-## Submitting a Preset
-1. In LiveGameSubs, export your preset (or copy your sanitized preset folder into `presets/<preset_id>/`).
-2. Run `python3 scripts/validate_and_build_index.py` locally to verify schema compliance and update `index.json`.
-3. Open a Pull Request!
+## How to Add or Update a Preset
+1. In LiveGameSubs, open **Preset Browser -> Export for Community PR** to generate a clean preset folder.
+2. Copy that folder into `presets/<preset_id>/` in your fork of this repo.
+3. Run `python3 scripts/validate_and_build_index.py` to check your files and update `index.json`.
+4. Open a pull request against `main`.
