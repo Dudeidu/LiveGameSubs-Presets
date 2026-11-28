@@ -1,4 +1,5 @@
-"""Cloudflare Worker for 1-click in-app LiveGameSubs preset submissions.
+/**
+ * Cloudflare Worker for 1-click in-app LiveGameSubs preset submissions.
 
 Deploy on Cloudflare Workers Free plan ($0/month, 100k req/day).
 Required encrypted Worker secret:
@@ -8,7 +9,7 @@ Optional environment variables (wrangler.toml):
   - GITHUB_REPO: "Dudeidu/LiveGameSubs-Presets"
   - MAX_OPEN_PRS: "25"
   - RATE_LIMIT_PER_HOUR: "5"
-"""
+ */
 
 const MAX_BODY_BYTES = 800 * 1024;
 const MAX_ZONES = 64;
