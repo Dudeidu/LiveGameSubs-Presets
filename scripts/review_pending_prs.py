@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Local maintainer script to scan pending PRs on LiveGameSubs-Presets using a local AI server.
+"""All-in-one local maintainer CLI to AI-validate and merge/close pending PRs on LiveGameSubs-Presets.
 
-Hardened against meta-prompt-injection and PR tampering:
-  1. Deterministically rejects any PR that modifies files outside `presets/<pid>/{zones.json,preset_meta.json,context.txt}`
-     or contains BiDi override / control characters.
-  2. Wraps untrusted PR file contents inside a per-run random hex boundary so malicious preset text
-     cannot hijack the reviewer's verdict.
-  3. Requests strict JSON output (`verdict`, `summary`, `findings`) and fails closed to `NEEDS_REVIEW`
-     if the AI output cannot be parsed.
-  4. Posts a GitHub Commit Status ("Local AI Preset Review") with reason, and automatically comments
-     full findings on `NEEDS_REVIEW` / `UNSAFE` PRs.
+Workflow in one command:
+  python3 scripts/review_pending_prs.py
+
+For each open PR touching `presets/**`:
+  1. Deterministically rejects any PR touching files outside `presets/<pid>/{zones.json,preset_meta.json,context.txt}`
+     or containing BiDi override / NUL / invisible characters.
+  2. Runs your local AI server (LM Studio, Ollama, llama-server on http://127.0.0.1:1234/v1)
+     inside a random-nonce untrusted boundary for an advisory security & quality verdict.
+  3. Updates the GitHub Commit Status ("Local AI Preset Review") with reason, and posts full
+     findings as a PR comment on `NEEDS_REVIEW` / `UNSAFE` PRs.
+  4. Prompts right in the terminal: [m]erge (squash-merge into main + delete branch),
+     [c]lose (close PR + delete branch), or [s]kip — or pass `--auto-merge-safe` to merge
+     validated SAFE PRs automatically without prompting (still skips NEEDS_REVIEW/UNSAFE).
 """
 
 from __future__ import annotations
@@ -69,17 +73,17 @@ def _gh_request(path: str, token: str, method: str = "GET", body: dict | None = 
         headers={
             "Authorization": f"Bearer {token}",
             "Accept": "application/vnd.github+json",
-            "User-Agent": "LiveGameSubs-Local-Reviewer/1.1",
+            "User-Agent": "LiveGameSubs-Local-Reviewer/1.2",
             "X-GitHub-Api-Version": "2022-11-28",
             **({"Content-Type": "application/json"} if data is not None else {}),
         },
     )
     with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+        raw = resp.read().decode("utf-8")
+        return json.loads(raw) if raw.strip() else {}
 
 
 def _fetch_pr_preset_bundle(pr: dict, token: str) -> tuple[str, list[str]]:
-    """Returns `(bundle_text, deterministic_violations)` for all files changed in `pr`."""
     pr_num = pr["number"]
     head_sha = pr["head"]["sha"]
     files = _gh_request(f"/pulls/{pr_num}/files?per_page=50", token)
@@ -109,6 +113,51 @@ def _fetch_pr_preset_bundle(pr: dict, token: str) -> tuple[str, list[str]]:
     return "\n".join(chunks), violations
 
 
+def _ci_validate_passed(head_sha: str, token: str) -> bool:
+    """Checks whether the GitHub Action 'Validate Community Presets' passed for head_sha."""
+    try:
+        runs = _gh_request(f"/commits/{head_sha}/check-runs", token)
+        for run in runs.get("check_runs", []):
+            name = str(run.get("name", "")).lower()
+            if "validate" in name:
+                return run.get("status") == "completed" and run.get("conclusion") == "success"
+    except Exception:
+        pass
+    return False
+
+
+def _delete_branch_safely(branch_ref: str, token: str) -> None:
+    if not branch_ref or branch_ref in ("main", "master", "dev"):
+        return
+    try:
+        _gh_request(f"/git/refs/heads/{branch_ref}", token, method="DELETE")
+        print(f"  -> Deleted branch '{branch_ref}'")
+    except Exception:
+        pass
+
+
+def _merge_pr(pr: dict, token: str) -> None:
+    num = pr["number"]
+    title = pr["title"]
+    branch = pr["head"]["ref"]
+    _gh_request(
+        f"/pulls/{num}/merge",
+        token,
+        method="PUT",
+        body={"commit_title": title, "merge_method": "squash"},
+    )
+    print(f"  -> Merged PR #{num} into main (index.json will rebuild automatically)")
+    _delete_branch_safely(branch, token)
+
+
+def _close_pr(pr: dict, token: str) -> None:
+    num = pr["number"]
+    branch = pr["head"]["ref"]
+    _gh_request(f"/pulls/{num}", token, method="PATCH", body={"state": "closed"})
+    print(f"  -> Closed PR #{num}")
+    _delete_branch_safely(branch, token)
+
+
 def _call_local_ai(base_url: str, model: str, system_prompt: str, user_payload: str) -> str:
     url = f"{base_url.rstrip('/')}/chat/completions"
     payload = {
@@ -133,7 +182,6 @@ def _call_local_ai(base_url: str, model: str, system_prompt: str, user_payload: 
 
 
 def _parse_ai_response(raw_text: str) -> tuple[str, str, list[str]]:
-    """Parses strict JSON verdict (fails closed to NEEDS_REVIEW on invalid output)."""
     cleaned = raw_text.strip()
     if cleaned.startswith("```"):
         cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE | re.DOTALL).strip()
@@ -171,11 +219,13 @@ def _format_status_desc(verdict: str, summary: str, findings: list[str]) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Review pending LiveGameSubs-Presets PRs using a local AI server.")
+    parser = argparse.ArgumentParser(description="AI-validate and merge/close pending LiveGameSubs-Presets PRs in one command.")
     parser.add_argument("--base-url", default="http://127.0.0.1:1234/v1", help="Local OpenAI-compatible AI URL")
     parser.add_argument("--model", default="", help="Optional model name (blank = currently loaded model)")
     parser.add_argument("--pr", type=int, default=0, help="Only inspect a specific PR number")
-    parser.add_argument("--dry-run", action="store_true", help="Print AI review without updating GitHub check status")
+    parser.add_argument("--dry-run", action="store_true", help="Print AI review without touching GitHub")
+    parser.add_argument("--review-only", action="store_true", help="Update GitHub status/comments without merge/close prompts")
+    parser.add_argument("--auto-merge-safe", action="store_true", help="Automatically merge PRs that pass CI validation AND AI SAFE verdict")
     parser.add_argument("--comment", action="store_true", help="Always post full AI findings as a PR comment (even when SAFE)")
     parser.add_argument("--no-comment", action="store_true", help="Never post PR comments (status check only)")
     parser.add_argument("--soft-needs-review", action="store_true", help="Mark NEEDS_REVIEW as 'pending' instead of red cross")
@@ -213,10 +263,12 @@ def main() -> int:
 
         review_md = _format_review_md(verdict, summary, findings)
         status_desc = _format_status_desc(verdict, summary, findings)
+        ci_ok = _ci_validate_passed(sha, token)
         print(review_md)
+        print(f"CI Validate Community Presets: {'PASS' if ci_ok else 'NOT PASSED / PENDING'}")
 
         if args.dry_run:
-            print("  [dry-run] Skipped GitHub status update.")
+            print("  [dry-run] Skipped GitHub updates.")
             continue
 
         if verdict == "SAFE":
@@ -236,7 +288,7 @@ def main() -> int:
                 "description": status_desc,
             },
         )
-        print(f"  -> Updated GitHub status '{STATUS_CONTEXT}' = {state} ({status_desc})")
+        print(f"  -> Updated GitHub status '{STATUS_CONTEXT}' = {state}")
 
         should_comment = (not args.no_comment) and (args.comment or verdict != "SAFE")
         if should_comment:
@@ -247,6 +299,29 @@ def main() -> int:
                 body={"body": f"### Local AI Preset Review (`{verdict}`)\n\n{review_md}\n\n*Advisory check only.*"},
             )
             print(f"  -> Posted advisory reason/findings comment on PR #{num}")
+
+        if args.review_only:
+            continue
+
+        if args.auto_merge_safe:
+            if verdict == "SAFE" and ci_ok:
+                _merge_pr(pr, token)
+            else:
+                print(f"  -> Left PR #{num} open for manual review (verdict={verdict}, ci_ok={ci_ok}).")
+            continue
+
+        choice = input(f"Action for PR #{num} ([m]erge / [c]lose / [s]kip) [s]: ").strip().lower()
+        if choice == "m":
+            if not ci_ok:
+                confirm = input("  WARNING: CI validation has not passed yet. Merge anyway? (y/N): ").strip().lower()
+                if confirm != "y":
+                    print("  -> Skipped.")
+                    continue
+            _merge_pr(pr, token)
+        elif choice == "c":
+            _close_pr(pr, token)
+        else:
+            print("  -> Skipped.")
 
     return 0
 

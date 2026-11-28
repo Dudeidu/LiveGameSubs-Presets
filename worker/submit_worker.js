@@ -243,8 +243,6 @@ function validateAndSanitizeSubmission(payload) {
     tags: Array.isArray(meta.tags)
       ? meta.tags.map((t) => cleanSingleLine(t, 32)).filter(Boolean).slice(0, 12)
       : [],
-    upvotes: 1,
-    rating: 5.0,
   };
 
   const cleanContext = sanitizeContext(payload.context_txt || "");
