@@ -1,0 +1,8 @@
+name = "livegamesubs-presets-submit"
+main = "submit_worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+GITHUB_REPO = "Dudeidu/LiveGameSubs-Presets"
+MAX_OPEN_PRS = "25"
+RATE_LIMIT_PER_HOUR = "5"
