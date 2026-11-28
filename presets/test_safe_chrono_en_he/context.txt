@@ -1,0 +1,7 @@
+# Notes
+Classic RPG test preset. Use natural spoken Hebrew.
+
+# Glossary
+- Crono -> קרונו | M | Silent protagonist
+- Marle -> מארל | F | Princess of Guardia
+- Lucca -> לוקה | F | Inventor and childhood friend

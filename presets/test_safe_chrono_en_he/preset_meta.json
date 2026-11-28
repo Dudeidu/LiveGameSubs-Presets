@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "preset_id": "test_safe_chrono_en_he",
+  "game_name": "Chrono Test RPG",
+  "title": "Chrono Test RPG (EN -> HE)",
+  "author": "TestUser",
+  "source_lang": "en",
+  "target_lang": "he",
+  "description": "Test safe preset with standard dialogue zone and character glossary.",
+  "tags": [
+    "rpg",
+    "test"
+  ],
+  "upvotes": 1,
+  "rating": 5
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "game_id": "test_safe_chrono_en_he",
+  "display_name": "Chrono Test RPG (EN -> HE)",
+  "source_lang": "en",
+  "target_lang": "he",
+  "honorifics": "omit",
+  "auto_detect_regions": true,
+  "zones": [
+    {
+      "zone_id": "dialogue",
+      "label": "Dialogue Box",
+      "rect": {
+        "x": 0.12,
+        "y": 0.74,
+        "w": 0.76,
+        "h": 0.2
+      },
+      "mode": "dialogue",
+      "enabled": true
+    }
+  ]
+}
