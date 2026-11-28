@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "app_version": "0.1.301",
+  "preset_id": "test_safe_chrono_en_he",
+  "meta": {
+    "schema_version": 2,
+    "preset_id": "test_safe_chrono_en_he",
+    "game_name": "Chrono Test RPG",
+    "title": "Chrono Test RPG (EN -> HE)",
+    "author": "TestUser",
+    "source_lang": "en",
+    "target_lang": "he",
+    "description": "Test safe preset with standard dialogue zone and character glossary.",
+    "tags": ["rpg", "test"]
+  },
+  "zones": {
+    "schema_version": 2,
+    "game_id": "test_safe_chrono_en_he",
+    "display_name": "Chrono Test RPG (EN -> HE)",
+    "source_lang": "en",
+    "target_lang": "he",
+    "honorifics": "omit",
+    "auto_detect_regions": true,
+    "zones": [
+      {
+        "zone_id": "dialogue",
+        "label": "Dialogue Box",
+        "rect": { "x": 0.12, "y": 0.74, "w": 0.76, "h": 0.20 },
+        "mode": "dialogue",
+        "enabled": true
+      }
+    ]
+  },
+  "context_txt": "# Notes\nClassic RPG test preset. Use natural spoken Hebrew.\n\n# Glossary\n- Crono -> קרונו | M | Silent protagonist\n- Marle -> מארל | F | Princess of Guardia\n- Lucca -> לוקה | F | Inventor and childhood friend\n"
+}
