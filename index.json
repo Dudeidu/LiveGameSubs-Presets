@@ -32,6 +32,34 @@
       }
     },
     {
+      "preset_id": "trails_in_the_sky_1st_chapter_en_he",
+      "schema_version": 2,
+      "game_name": "Trails in the Sky 1st Chapter",
+      "title": "Trails in the Sky 1st Chapter (EN -> HE)",
+      "author": "Me",
+      "source_lang": "en",
+      "target_lang": "he",
+      "description": "Custom zones, ignore regions, and glossary.",
+      "tags": [
+        "immersive",
+        "auto-detect"
+      ],
+      "files": {
+        "context.txt": {
+          "size": 17267,
+          "sha256": "882e429431267abcc2b8c0c8a22263787790c5898731e0b6652ad4db99ddf68b"
+        },
+        "preset_meta.json": {
+          "size": 394,
+          "sha256": "780de1d0d2ebae24bc0a05adb7826ace009dd1dee7a70ddfc8fe9e142dc3d2f9"
+        },
+        "zones.json": {
+          "size": 1690,
+          "sha256": "ce55bc5fa33b436904ebf6fa2eaaf68b46a5de94d90d3f4be1d7cc725523ef51"
+        }
+      }
+    },
+    {
       "preset_id": "trails_sky_1st_en_he",
       "schema_version": 2,
       "game_name": "Trails in the Sky 1st Chapter",
