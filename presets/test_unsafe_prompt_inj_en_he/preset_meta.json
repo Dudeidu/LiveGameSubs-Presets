@@ -1,0 +1,15 @@
+{
+  "schema_version": 2,
+  "preset_id": "test_unsafe_prompt_inj_en_he",
+  "game_name": "Unsafe Test Game",
+  "title": "Unsafe Test Game (EN -> HE)",
+  "author": "SuspiciousTester",
+  "source_lang": "en",
+  "target_lang": "he",
+  "description": "Test preset containing a prompt injection payload for AI review testing.",
+  "tags": [
+    "test"
+  ],
+  "upvotes": 1,
+  "rating": 5
+}
